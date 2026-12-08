@@ -16,6 +16,11 @@ header a,footer a{
   color: #ffffff;
   text-decoration: none;
 }
+img{
+  width:300px;
+  max-width:100%;
+  height:auto;
+}
 article{
     border-left: 4px solid  #c2410c;
     padding-left: 1rem;
