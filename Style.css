@@ -26,3 +26,17 @@ th{
 table{
     margin:2rem auto;
 }
+form input:not([type="radio"]){
+    display: block;
+    width:100%;
+    box-sizing: border-box;
+    border:2px solid;
+    padding: 0.5rem;
+    margin-top:5px;
+}
+form button{
+    background:#c2410c;
+    color:white;
+    padding: 10px 20px;
+    border:none;
+}
