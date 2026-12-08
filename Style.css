@@ -3,6 +3,9 @@ body {
   font-size:1.125rem;
   background-color: #f7f3ea;
   color: #222222;
+  padding: 1rem;
+  max-width: 800px;
+  margin: 0 auto;
 }
 header,footer{
   background-color:#1f3a5f;
@@ -12,6 +15,16 @@ header,footer{
 header a,footer a{
   color: #ffffff;
   text-decoration: none;
+}
+article{
+    border-left: 4px solid  #c2410c;
+    padding-left: 1rem;
+}
+.link{
+    color: #1f5f8b;
+}
+.link:hover{
+    color:#c2410c ;
 }
 table,th,td,tr{
     border-collapse:collapse;
