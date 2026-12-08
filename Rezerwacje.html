@@ -1,1 +1,44 @@
-
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Przeprawa promowa „Wydra” -Regulamin</title>
+     <link rel="stylesheet" href="Style.css">
+  </head>
+   <h1>Przeprawa promowa „Wydra”</h1>
+      <header>
+        <nav>
+            <ul>
+        <li> <a href="https://oskar-webdev.github.io/HTML/Prom">Start</a></li>
+        <li><a href="https://oskar-webdev.github.io/HTML/Regulamin">Regulamin przeprawy promowej</a></li>
+        <li><a href="https://oskar-webdev.github.io/HTML/Godziny">Harmonogram</a></li>
+        <li> <a href="https://oskar-webdev.github.io/HTML/Cennik">Cennik</a></li>
+        <li> <a href="https://oskar-webdev.github.io/HTML/Rezerwacje">Rezerwacje</a></li>
+        
+            </ul>
+        </nav>
+    </header>
+    
+    <form>
+        <p><label for="groupname">Nazwa grupy </label><input type="text" name="groupname" required></p>
+        <p><label for="groupname">Liczba osób </label><input type="number" name="groupcount" min="5" max="48" required></p>
+        <p><label for="groupname">Data </label><input type="date" id="day" name="groupdat" min="2027-05-01" max="2027-09-30" required></p>
+        <fieldset>
+            <legend>Brzeg z którego odpływa grupa</legend>
+            <p><input type="radio" name="driver" id="r1" value="Brzeg" required>
+            <label for="r1">Brzeg Górny</label></p>
+            <p><input type="radio" name="driver" id="r2" value="Kępa">
+            <label for="r2">Kępa Łąkowa</label></p>
+        </fieldset>
+        <p><label for="groupname">Liczba rowerów</label><input type="number" name="bikecount"min="0" max="10"></p>
+        <p><label for="groupname">Email</label><input type="email" id="email" name="email" required></p>
+        <p><label for="groupname">Numer karnetu</label><input type="text" id="licence" name="licence" pattern="WY-[0-9]{4}"></p>
+        <p><button type="submit">Wyślij rezerwacje</button></p>
+    </form>
+    
+    <footer>
+        <h2>KONTAKT</h2>
+            Józef Wydra Brzeg Górny 7 <a href="mailto:przeprawa.wydra@example.com">Email</a>
+    </footer>
+</html>
