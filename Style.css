@@ -58,3 +58,17 @@ form button{
     padding: 10px 20px;
     border:none;
 }
+dl {
+  padding-left: 40px; /* zachowuje ogólne przesunięcie całej listy z <ul> */
+}
+
+dt {
+  font-weight: bold;
+  margin-top: 1.33em;
+  margin-bottom: 1.33em;
+}
+
+dd {
+  margin-left: 0;
+  margin-bottom: 1em;
+}
